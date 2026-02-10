@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mikkel Hejs</title>
+    <style>
+        body{
+            font-family: sans-serif;
+            background-color: #eaeaea;
+            color: #323232;
+        }
+        img{
+            display: block;
+            width: 100%;
+        }
+        #grid-1 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.5rem;
+            border: 1px solid #c3c3c3;
+        }
+        @media (min-width: 600px){
+        div#myRedDIV   {order: 4;}
+        div#myBlueDIV  {order: 1;}
+        div#myGreenDIV {order: 3;}
+        div#myYellowDIV  {order: 1;}
+        }
+        @media (min-width: 800px){
+        div#myRedDIV   {order: 2;}
+        div#myBlueDIV  {order: 4;}
+        div#myGreenDIV {order: 1;}
+        div#myYellowDIV  {order: 3;}
+        }
+        @media (min-width: 980px){
+        div#myRedDIV   {order: 4;}
+        div#myBlueDIV  {order: 3;}
+        div#myGreenDIV {order: 2;}
+        div#myYellowDIV  {order: 1;}
+        }
+    </style>
+</head>
+<body>
+        <h1>The order Property</h1>
+        <div id="grid-1">
+            <div id="blue-fork"><img src="Assets/images/Uploads/Git-Peach.svg" alt=""></div>
+            <div id="green-fork"><img src="Assets/images/Uploads/Git-Blue.svg" alt=""></div>
+            <div id="red-fork"><img src="Assets/images/Uploads/Git-Lime.svg" alt=""></div>
+            <div id="yellow-fork"><img src="Assets/images/Uploads/Git-Yellow.svg" alt=""></div>    
+            <div id="purple-fork"><img src="Assets/images/Uploads/Git-Peach.svg" alt=""></div>
+            <div id="green-git"><img src="Assets/images/Uploads/Git-Blue.svg" alt=""></div>
+            <div id="red-git"><img src="Assets/images/Uploads/Git-Lime.svg" alt=""></div>
+            <div id="yellow-gir"><img src="Assets/images/Uploads/Git-Yellow.svg" alt=""></div>
+            <div id="blue-git"><img src="Assets/images/Uploads/Git-Lime.svg" alt=""></div>
+            <div id="purple-git"><img src="Assets/images/Uploads/Git-Yellow.svg" alt=""></div>    
+        </div>
+</body>
+</html>

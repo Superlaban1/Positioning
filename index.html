@@ -7,9 +7,64 @@
     <link rel="stylesheet" href="assets/css/site.css">
     <link rel="shortcut icon" href="assets/img/gyattmanden.jpg" type="image/x-icon">
     <script src="assets/js/site.js"></script>
+    <style>
+        /* GLOBAL PARAMETERS */
+        body{
+            font-family: 'Roboto', sans-serif;
+            background-color: #f1f1f1;
+            color: #353535;
+        }
+        /* ALL HEADINGS */
+        h1, h2, h3{
+            font-weight: 300;
+            margin: 0.6rem 0;
+            color: #6688aa;
+        }
+        #header-main{
+            background-color: #313131;
+            color: #f2f2f2;
+            padding: 0.5rem 1rem;
+        }
+        main{
+            padding: 1rem;
+        }
+        /* MEDIA QUERIES */
+        /* OVER 400PX */
+        @media (min-width: 400px){
+            body{
+                background-color: orange;
+            }
+        }
+        /* OVER 800PX */
+        @media (min-width: 800px){
+            body{
+                background-color: orangered;
+            }
+        }
+        /* OVER 1300PX */
+        @media (min-width: 1300px){
+            body{
+                background-color: red;
+            }
+        }
+        #header-main div{
+        position: absolute;
+        top: 150px;
+        left: 200px;
+        scale: calc(10);
+        color: lime;
+        }
+    </style>
+
 </head>
+
 <body>
-    <h1>boiler plate</h1>
-    
+    <h1>Trying to make it work</h1>
+    <header id="header-main">
+    <img src="assets/img/gyattmanden.jpg" alt="me">
+    <div>
+        ME!
+    </div>
 </body>
 </html>
+
